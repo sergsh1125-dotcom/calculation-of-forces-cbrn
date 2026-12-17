@@ -201,9 +201,22 @@ st.markdown(
         text-transform: uppercase !important;
     }
 
-    button[kind="primary"] {
+    button[kind="primary"],
+    button[kind="primary"] p,
+    button[kind="primary"] span,
+    button[kind="primary"] div {
         background-color: #ffd700 !important;
         color: #0b0f19 !important;
+        -webkit-text-fill-color: #0b0f19 !important;
+    }
+
+    button[kind="primary"]:hover,
+    button[kind="primary"]:hover p,
+    button[kind="primary"]:hover span,
+    button[kind="primary"]:hover div {
+        background-color: #f0c800 !important;
+        color: #0b0f19 !important;
+        -webkit-text-fill-color: #0b0f19 !important;
     }
 
     button[kind="primary"]:hover {
